@@ -1,0 +1,13 @@
+faiss-cpu
+sentence-transformers==5.7.0
+httpx
+pypdf
+python-docx
+pandas
+numpy
+matplotlib
+seaborn
+torch==2.15.0
+transformers==4.52.4
+huggingface-hub==0.30.2
+kernels==0.12.3
